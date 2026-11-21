@@ -37,7 +37,7 @@ export default function CurriculumPage() {
             </p>
           </div>
           <a
-            href="https://salsa-steps-web-kgww.vercel.app/"
+            href="https://salsa-steps-web.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="shrink-0 bg-gold text-dark hover:bg-gold/80 px-6 py-3 rounded-lg font-bold text-sm transition-all hover:scale-105 whitespace-nowrap"
