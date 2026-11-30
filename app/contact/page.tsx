@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { ContactForm }          from '@/components/forms/ContactForm';
 import { MapEmbedPlaceholder }  from '@/components/ui/MapEmbedPlaceholder';
 import { mockSiteSettings }     from '@/lib/mock-data/site-settings';
 
@@ -50,20 +49,6 @@ export default function ContactPage() {
                 </div>
               </li>
               <li className="flex items-start gap-4">
-                <span className="text-2xl">💬</span>
-                <div>
-                  <p className="font-bold text-dark text-sm mb-1">WhatsApp</p>
-                  <a
-                    href={mockSiteSettings.whatsapp}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-primary text-sm hover:underline"
-                  >
-                    הצטרף לקבוצת ה-WhatsApp
-                  </a>
-                </div>
-              </li>
-              <li className="flex items-start gap-4">
                 <span className="text-2xl">📸</span>
                 <div>
                   <p className="font-bold text-dark text-sm mb-1">Instagram</p>
@@ -83,12 +68,18 @@ export default function ContactPage() {
             <MapEmbedPlaceholder address={mockSiteSettings.location} />
           </div>
 
-          {/* Contact Form */}
-          <div>
-            <h2 className="font-display text-2xl font-bold text-dark mb-6">שלח הודעה</h2>
-            <div className="bg-white rounded-2xl shadow-sm p-8">
-              <ContactForm />
-            </div>
+          {/* WhatsApp contact */}
+          <div className="self-start rounded-2xl bg-white p-6 shadow-sm sm:p-8">
+            <h2 className="font-display text-2xl font-bold text-dark mb-3">קבוצת הוואטסאפ שלנו</h2>
+            <p className="mb-5 text-gray-600">לעדכונים ולשאלות על הפעילות, הצטרפו לקבוצה.</p>
+            <a
+              href={mockSiteSettings.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center rounded-lg bg-[#146c43] px-5 py-3 font-bold text-white hover:bg-[#105736] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#146c43]"
+            >
+              הצטרפו לקבוצת הוואטסאפ
+            </a>
           </div>
         </div>
       </div>
